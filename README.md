@@ -3,6 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Bungee&weight=700&size=44&pause=500&color=FF4500&center=true&vCenter=true&width=1100&height=130&lines=BEDWARS+SCRIPT+2026;KILL+AURA+%7C+BED+ESP+%7C+FLY;DOMINATE+THE+LOBBY" alt="BedWars Script 2026" />
 
 <br/>
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/000eb1a0-f4fe-4c6e-81a5-05dedfe5fe24" />
 
 <img src="https://img.shields.io/badge/Status-UNDETECTED-FF4500?style=for-the-badge&labelColor=1A1A1A" />
 <img src="https://img.shields.io/badge/Version-v2.0--2026-1A1A1A?style=for-the-badge&labelColor=FF4500" />
